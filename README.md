@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ixartz](https://github.com/ixartz) in [ixartz/Next-JS-Landing-Page-Starter-Template](https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Landing Page Template built with Next JS 14+, Tailwind CSS 3 and TypeScript [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow%20%40Ixartz)](https://twitter.com/ixartz)
 
 <p align="center">
